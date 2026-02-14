@@ -1,0 +1,14 @@
+/* Hide everything except buttons */
+.entity-row:not([data-domain="button"]) {
+  display: none !important;
+}
+
+/* Make the button huge and red */
+button {
+  background: red !important;
+  color: white !important;
+  font-size: 48px !important;
+  padding: 40px 80px !important;
+  border-radius: 20px !important;
+  margin-top: 40vh !important;
+}
